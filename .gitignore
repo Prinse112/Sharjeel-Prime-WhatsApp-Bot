@@ -1,0 +1,8 @@
+.env
+.venv/
+__pycache__/
+*.py[cod]
+.DS_Store
+google_oauth_client.json
+client_secret*.json
+*.token
